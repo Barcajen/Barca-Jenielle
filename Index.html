@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I Love You ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+}
+
+.box{
+    text-align:center;
+    color:white;
+}
+
+h1{
+    font-size:45px;
+}
+
+button{
+    padding:12px 30px;
+    font-size:20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#4CAF50;
+    color:white;
+}
+
+#no{
+    background:#f44336;
+    color:white;
+    position:absolute;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>I Love You ❤️</h1>
+    <h2>Do you love me?</h2>
+
+    <button id="yes" onclick="yes()">YES 💖</button>
+    <button id="no" onmouseover="moveNo()">NO 😅</button>
+
+    <h2 id="msg"></h2>
+</div>
+
+<script>
+function yes(){
+    document.getElementById("msg").innerHTML="Yay! ❤️ I Love You Too! 🥰";
+}
+
+function moveNo(){
+    var no=document.getElementById("no");
+    no.style.left=Math.random()*(window.innerWidth-100)+"px";
+    no.style.top=Math.random()*(window.innerHeight-50)+"px";
+}
+</script>
+
+</body>
+</html>
